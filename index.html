@@ -1,0 +1,1056 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>noPROPZZ — Marketing Plan 2026</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap');
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --black: #0a0a0a;
+    --white: #f5f2ee;
+    --warm: #e8936a;
+    --gold: #c9a96e;
+    --muted: #6b6560;
+    --border: rgba(245,242,238,0.12);
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--black);
+    color: var(--white);
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 300;
+    line-height: 1.6;
+  }
+
+  /* NAV */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.4rem 3rem;
+    background: rgba(10,10,10,0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .nav-logo {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.1rem;
+    letter-spacing: 0.05em;
+    color: var(--white);
+    text-decoration: none;
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+  }
+
+  .nav-links a {
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 0.8rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    transition: color 0.2s;
+  }
+
+  .nav-links a:hover { color: var(--white); }
+
+  /* SECTIONS */
+  section {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 8rem 3rem 5rem;
+    border-bottom: 1px solid var(--border);
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  section.full {
+    max-width: 100%;
+    padding: 0;
+    min-height: 100vh;
+  }
+
+  /* HERO */
+  .hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 8rem 3rem 5rem;
+    max-width: 1100px;
+    margin: 0 auto;
+    position: relative;
+  }
+
+  .hero-tag {
+    font-size: 0.72rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--warm);
+    margin-bottom: 2rem;
+  }
+
+  .hero h1 {
+    font-family: 'DM Serif Display', serif;
+    font-size: clamp(3.5rem, 8vw, 7rem);
+    line-height: 1.0;
+    font-weight: 400;
+    max-width: 800px;
+    margin-bottom: 2rem;
+  }
+
+  .hero h1 em {
+    font-style: italic;
+    color: var(--gold);
+  }
+
+  .hero-sub {
+    font-size: 1rem;
+    color: var(--muted);
+    max-width: 480px;
+    line-height: 1.8;
+    margin-bottom: 3rem;
+  }
+
+  .hero-meta {
+    display: flex;
+    gap: 3rem;
+    border-top: 1px solid var(--border);
+    padding-top: 2rem;
+    width: 100%;
+    max-width: 600px;
+  }
+
+  .hero-meta-item label {
+    font-size: 0.68rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--muted);
+    display: block;
+    margin-bottom: 0.3rem;
+  }
+
+  .hero-meta-item span {
+    font-size: 0.9rem;
+    color: var(--white);
+  }
+
+  /* SECTION LABELS */
+  .section-label {
+    font-size: 0.68rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--warm);
+    margin-bottom: 1.5rem;
+  }
+
+  .section-number {
+    font-family: 'DM Serif Display', serif;
+    font-size: 0.8rem;
+    color: var(--muted);
+    margin-bottom: 0.5rem;
+  }
+
+  h2 {
+    font-family: 'DM Serif Display', serif;
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    font-weight: 400;
+    line-height: 1.15;
+    margin-bottom: 2.5rem;
+  }
+
+  h3 {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 1rem;
+    margin-top: 2rem;
+  }
+
+  p {
+    color: rgba(245,242,238,0.75);
+    margin-bottom: 1rem;
+    max-width: 640px;
+    font-size: 0.97rem;
+  }
+
+  /* POSITIONING BLOCK */
+  .position-block {
+    border: 1px solid var(--border);
+    padding: 2.5rem;
+    margin: 2rem 0;
+    position: relative;
+    max-width: 720px;
+  }
+
+  .position-block::before {
+    content: '"';
+    font-family: 'DM Serif Display', serif;
+    font-size: 6rem;
+    color: var(--warm);
+    opacity: 0.3;
+    position: absolute;
+    top: -1rem;
+    left: 1.5rem;
+    line-height: 1;
+  }
+
+  .position-block p {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.4rem;
+    line-height: 1.5;
+    color: var(--white);
+    font-style: italic;
+    max-width: 100%;
+  }
+
+  /* COMPETITOR TABLE */
+  .competitor-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1px;
+    background: var(--border);
+    border: 1px solid var(--border);
+    margin: 2rem 0;
+  }
+
+  .competitor-card {
+    background: var(--black);
+    padding: 2rem;
+  }
+
+  .competitor-card.highlight {
+    background: rgba(232, 147, 106, 0.07);
+  }
+
+  .competitor-name {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .competitor-tag {
+    font-size: 0.7rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--warm);
+    margin-bottom: 1rem;
+    display: block;
+  }
+
+  .competitor-card p {
+    font-size: 0.85rem;
+    color: var(--muted);
+    max-width: 100%;
+    margin-bottom: 0.5rem;
+  }
+
+  .competitor-weakness {
+    color: rgba(232, 147, 106, 0.7) !important;
+    font-size: 0.8rem !important;
+  }
+
+  /* AUDIENCE GRID */
+  .audience-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin: 2rem 0;
+  }
+
+  .audience-card {
+    border: 1px solid var(--border);
+    padding: 1.8rem;
+    transition: border-color 0.2s;
+  }
+
+  .audience-card:hover { border-color: var(--warm); }
+
+  .audience-icon {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .audience-title {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .audience-card p {
+    font-size: 0.82rem;
+    color: var(--muted);
+    max-width: 100%;
+    margin-bottom: 0.5rem;
+  }
+
+  .audience-value {
+    font-size: 0.75rem;
+    color: var(--gold);
+    letter-spacing: 0.05em;
+  }
+
+  /* CHANNELS */
+  .channel-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+    background: var(--border);
+    border: 1px solid var(--border);
+    margin: 2rem 0;
+  }
+
+  .channel-item {
+    display: grid;
+    grid-template-columns: 200px 1fr 140px;
+    gap: 2rem;
+    background: var(--black);
+    padding: 1.8rem 2rem;
+    align-items: start;
+    transition: background 0.2s;
+  }
+
+  .channel-item:hover { background: rgba(245,242,238,0.02); }
+
+  .channel-name {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.1rem;
+  }
+
+  .channel-desc {
+    font-size: 0.85rem;
+    color: var(--muted);
+    line-height: 1.6;
+  }
+
+  .channel-priority {
+    font-size: 0.7rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding: 0.35rem 0.8rem;
+    border: 1px solid;
+    text-align: center;
+    align-self: start;
+  }
+
+  .priority-high {
+    color: var(--warm);
+    border-color: var(--warm);
+  }
+
+  .priority-med {
+    color: var(--gold);
+    border-color: var(--gold);
+  }
+
+  .priority-low {
+    color: var(--muted);
+    border-color: var(--muted);
+  }
+
+  /* TIMELINE */
+  .timeline {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1px;
+    background: var(--border);
+    border: 1px solid var(--border);
+    margin: 2rem 0;
+  }
+
+  .timeline-phase {
+    background: var(--black);
+    padding: 2.5rem 2rem;
+  }
+
+  .timeline-phase.active {
+    background: rgba(232, 147, 106, 0.05);
+  }
+
+  .phase-label {
+    font-size: 0.68rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--warm);
+    margin-bottom: 0.5rem;
+  }
+
+  .phase-title {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.3rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .phase-items {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+
+  .phase-items li {
+    font-size: 0.83rem;
+    color: var(--muted);
+    padding-left: 1rem;
+    position: relative;
+    line-height: 1.5;
+  }
+
+  .phase-items li::before {
+    content: '—';
+    position: absolute;
+    left: 0;
+    color: var(--warm);
+    opacity: 0.5;
+  }
+
+  /* CONTENT PILLARS */
+  .pillars {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 1rem;
+    margin: 2rem 0;
+  }
+
+  .pillar {
+    border: 1px solid var(--border);
+    padding: 1.5rem 1.2rem;
+    text-align: center;
+  }
+
+  .pillar-number {
+    font-family: 'DM Serif Display', serif;
+    font-size: 2.5rem;
+    color: var(--warm);
+    opacity: 0.4;
+    line-height: 1;
+    margin-bottom: 0.8rem;
+  }
+
+  .pillar-title {
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--white);
+    margin-bottom: 0.5rem;
+  }
+
+  .pillar p {
+    font-size: 0.78rem;
+    color: var(--muted);
+    max-width: 100%;
+  }
+
+  /* GEO ROLLOUT */
+  .geo-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    margin: 2rem 0;
+  }
+
+  .geo-card {
+    border: 1px solid var(--border);
+    padding: 1.8rem;
+  }
+
+  .geo-phase {
+    font-size: 0.68rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--warm);
+    margin-bottom: 0.5rem;
+  }
+
+  .geo-title {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .geo-countries {
+    font-size: 0.82rem;
+    color: var(--muted);
+  }
+
+  /* WHY WIN */
+  .win-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin: 2rem 0;
+  }
+
+  .win-item {
+    padding: 2rem;
+    border-left: 2px solid var(--warm);
+    padding-left: 1.5rem;
+  }
+
+  .win-item h4 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+    font-weight: 400;
+  }
+
+  .win-item p {
+    font-size: 0.85rem;
+    color: var(--muted);
+    max-width: 100%;
+  }
+
+  /* CLOSING */
+  .closing {
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 6rem 3rem;
+    max-width: 800px;
+    margin: 0 auto;
+  }
+
+  .closing h2 {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    margin-bottom: 1.5rem;
+  }
+
+  .closing p {
+    font-size: 1rem;
+    color: var(--muted);
+    max-width: 500px;
+    margin: 0 auto 2.5rem;
+  }
+
+  .closing-link {
+    display: inline-block;
+    border: 1px solid var(--warm);
+    color: var(--warm);
+    text-decoration: none;
+    padding: 0.8rem 2.5rem;
+    font-size: 0.8rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    transition: all 0.2s;
+  }
+
+  .closing-link:hover {
+    background: var(--warm);
+    color: var(--black);
+  }
+
+  /* REVENUE TABLE */
+  .revenue-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1px;
+    background: var(--border);
+    border: 1px solid var(--border);
+    margin: 2rem 0;
+  }
+
+  .revenue-card {
+    background: var(--black);
+    padding: 2rem;
+  }
+
+  .revenue-card.highlight {
+    background: rgba(232, 147, 106, 0.05);
+  }
+
+  .revenue-type {
+    font-size: 0.68rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--warm);
+    margin-bottom: 0.8rem;
+  }
+
+  .revenue-title {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+  }
+
+  .revenue-card p {
+    font-size: 0.82rem;
+    color: var(--muted);
+    max-width: 100%;
+    margin-bottom: 0.4rem;
+  }
+
+  .revenue-value {
+    font-size: 1rem;
+    color: var(--gold);
+    margin-top: 1rem;
+    font-family: 'DM Serif Display', serif;
+  }
+
+  /* SCROLLBAR */
+  ::-webkit-scrollbar { width: 4px; }
+  ::-webkit-scrollbar-track { background: var(--black); }
+  ::-webkit-scrollbar-thumb { background: var(--muted); border-radius: 2px; }
+
+  /* DIVIDER */
+  hr {
+    border: none;
+    border-top: 1px solid var(--border);
+    margin: 2rem 0;
+  }
+
+  @media (max-width: 768px) {
+    nav { padding: 1rem 1.5rem; }
+    .nav-links { display: none; }
+    .hero, section { padding: 6rem 1.5rem 3rem; }
+    .competitor-grid, .audience-grid, .timeline, .geo-grid, .revenue-grid { grid-template-columns: 1fr; }
+    .pillars { grid-template-columns: repeat(2, 1fr); }
+    .win-grid { grid-template-columns: 1fr; }
+    .channel-item { grid-template-columns: 1fr; }
+    .channel-priority { width: fit-content; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a class="nav-logo" href="#">noPROPZZ</a>
+  <ul class="nav-links">
+    <li><a href="#market">Market</a></li>
+    <li><a href="#positioning">Positioning</a></li>
+    <li><a href="#audience">Audience</a></li>
+    <li><a href="#channels">Channels</a></li>
+    <li><a href="#roadmap">Roadmap</a></li>
+    <li><a href="#why">Why We Win</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-tag">Marketing Plan — 2026</div>
+  <h1>Art that<br><em>earns its place</em><br>on the wall.</h1>
+  <p class="hero-sub">A strategic plan for growing noPROPZZ prints across Europe — from first sales to a sustainable B2B and B2C revenue engine.</p>
+  <div class="hero-meta">
+    <div class="hero-meta-item">
+      <label>Collective</label>
+      <span>Kätlin Klaus & Marleen</span>
+    </div>
+    <div class="hero-meta-item">
+      <label>Market</label>
+      <span>Europe — Phase 1: Scandinavia</span>
+    </div>
+    <div class="hero-meta-item">
+      <label>Year</label>
+      <span>2026</span>
+    </div>
+  </div>
+</div>
+
+<!-- 1. MARKET -->
+<section id="market">
+  <div class="section-number">01</div>
+  <div class="section-label">The Landscape</div>
+  <h2>Who is out there<br>and what are they missing</h2>
+  <p>The fine art print market is crowded at the bottom and sparse at the top. The opportunity is in the middle — authentic, story-driven photography at an accessible price point, with a serious B2B proposition.</p>
+
+  <div class="competitor-grid">
+    <div class="competitor-card">
+      <div class="competitor-name">Desenio / Poster Store</div>
+      <span class="competitor-tag">Mass Market</span>
+      <p>Affordable, trendy, influencer-driven. Present in 35+ countries. Targets everyone — which means they speak to no one specifically.</p>
+      <p class="competitor-weakness">Weakness: Generic, no real story, no photographer behind the work.</p>
+    </div>
+    <div class="competitor-card">
+      <div class="competitor-name">The Poster Club</div>
+      <span class="competitor-tag">Curated Nordic</span>
+      <p>Copenhagen-based, design-conscious, editorial coverage. Strong Nordic aesthetic. No B2B trade programme.</p>
+      <p class="competitor-weakness">Weakness: Curated but not authored. No photographers with a real voice.</p>
+    </div>
+    <div class="competitor-card">
+      <div class="competitor-name">Society6 / Etsy</div>
+      <span class="competitor-tag">Marketplace</span>
+      <p>Anyone can sell, everything is searchable. Race to the bottom on price. No brand identity possible.</p>
+      <p class="competitor-weakness">Weakness: No story, no positioning, no collective identity.</p>
+    </div>
+    <div class="competitor-card highlight">
+      <div class="competitor-name">noPROPZZ</div>
+      <span class="competitor-tag">Our Position — The Gap</span>
+      <p>Authentic fine art photography with two real photographers behind every image. Made to order. Produced in Europe. Story-driven collections across continents.</p>
+      <p style="color: var(--gold); font-size: 0.82rem;">The only print collective of this kind operating from the Scandinavian/Baltic space.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 2. POSITIONING -->
+<section id="positioning">
+  <div class="section-number">02</div>
+  <div class="section-label">Positioning</div>
+  <h2>We are not<br>a print shop.</h2>
+
+  <div class="position-block">
+    <p>noPROPZZ is an artists' collective. Two real photographers. Real locations. Real stories behind every image. Made to order — never mass produced. Produced locally in Europe.</p>
+  </div>
+
+  <p>This is the core message across every channel. Prints that carry the weight of a specific place, light, and moment. Not decoration. Not filler. Images that hold their own on a wall that means something.</p>
+
+  <h3>What makes this different</h3>
+  <div class="win-grid">
+    <div class="win-item">
+      <h4>Authentic authorship</h4>
+      <p>Kätlin + Marleen. Two photographers with real careers, real travel, real creative vision. Every image has a story and a name behind it.</p>
+    </div>
+    <div class="win-item">
+      <h4>Made to order</h4>
+      <p>Never mass produced. This is not a poster. This is a considered object — printed when ordered, produced locally in Europe.</p>
+    </div>
+    <div class="win-item">
+      <h4>Collection thinking</h4>
+      <p>New York series. Sunset collection. Coastal collection. Collections give buyers a reason to come back and trade partners a story to sell.</p>
+    </div>
+    <div class="win-item">
+      <h4>Collaborative DNA</h4>
+      <p>Alex Norqvist collaboration as first example. The collective model opens doors to future artist partnerships and co-releases.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 3. AUDIENCE -->
+<section id="audience">
+  <div class="section-number">03</div>
+  <div class="section-label">Target Audiences</div>
+  <h2>Two lanes.<br>Both matter.</h2>
+  <p>B2B generates faster revenue and higher order values. B2C builds the brand and creates long-term recurring income. Run both simultaneously, prioritise B2B in the first 6 months.</p>
+
+  <h3>B2B — Priority</h3>
+  <div class="audience-grid">
+    <div class="audience-card">
+      <div class="audience-icon">🏨</div>
+      <div class="audience-title">Boutique Hotels</div>
+      <p>Need art for rooms, lobbies, corridors. Redecorate every 2–3 years. Premium placements, high volume.</p>
+      <div class="audience-value">Avg. order: €500–5,000+</div>
+    </div>
+    <div class="audience-card">
+      <div class="audience-icon">✏️</div>
+      <div class="audience-title">Interior Designers</div>
+      <p>Specify art for multiple clients at once. One relationship = many placements. 20% commission model.</p>
+      <div class="audience-value">Avg. order: €300–2,000+</div>
+    </div>
+    <div class="audience-card">
+      <div class="audience-icon">🏢</div>
+      <div class="audience-title">Corporate Offices</div>
+      <p>Banks, law firms, tech companies. Large wall space, premium budgets, local artist angle resonates.</p>
+      <div class="audience-value">Avg. order: €500–3,000+</div>
+    </div>
+    <div class="audience-card">
+      <div class="audience-icon">🧘</div>
+      <div class="audience-title">Yoga & Wellness</div>
+      <p>Atmosphere-driven. Sunset and coastal collections are a natural fit. Growing market across Scandinavia.</p>
+      <div class="audience-value">Avg. order: €200–800</div>
+    </div>
+    <div class="audience-card">
+      <div class="audience-icon">☕</div>
+      <div class="audience-title">Cafes & Restaurants</div>
+      <p>Design-forward hospitality spaces where art is part of the identity and the Instagram moment.</p>
+      <div class="audience-value">Avg. order: €200–1,000</div>
+    </div>
+    <div class="audience-card">
+      <div class="audience-icon">🎨</div>
+      <div class="audience-title">Art Consultants</div>
+      <p>Source art professionally for hotels, offices, clinics. One yes = 10–50 placements.</p>
+      <div class="audience-value">Avg. order: €1,000+</div>
+    </div>
+  </div>
+
+  <h3>B2C — Brand Building</h3>
+  <div class="audience-grid">
+    <div class="audience-card">
+      <div class="audience-icon">🏠</div>
+      <div class="audience-title">Design-Conscious Millennials</div>
+      <p>25–40. Furnishing homes. Want authenticity, not an IKEA poster. Follow interior accounts on Instagram.</p>
+      <div class="audience-value">Avg. order: €77–280</div>
+    </div>
+    <div class="audience-card">
+      <div class="audience-icon">✈️</div>
+      <div class="audience-title">Travel Enthusiasts</div>
+      <p>Connect emotionally with location-driven photography. A print is a way to hold onto a feeling.</p>
+      <div class="audience-value">Avg. order: €77–220</div>
+    </div>
+    <div class="audience-card">
+      <div class="audience-icon">🎁</div>
+      <div class="audience-title">Gift Buyers</div>
+      <p>Prints as meaningful, premium gifts. Birthdays, housewarming, art lovers. Seasonal campaign potential.</p>
+      <div class="audience-value">Avg. order: €100–220</div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. REVENUE -->
+<section id="revenue">
+  <div class="section-number">04</div>
+  <div class="section-label">Revenue Model</div>
+  <h2>Three streams.<br>One product.</h2>
+
+  <div class="revenue-grid">
+    <div class="revenue-card highlight">
+      <div class="revenue-type">Stream 01 — Priority</div>
+      <div class="revenue-title">B2B Trade Programme</div>
+      <p>20% commission to interior designers and trade partners.</p>
+      <p>Unique discount code per partner, tracked in Shopify.</p>
+      <p>Monthly payouts via bank transfer.</p>
+      <p>No upfront cost or minimum order for partners.</p>
+      <div class="revenue-value">Target: 15–20 active partners by month 6</div>
+    </div>
+    <div class="revenue-card">
+      <div class="revenue-type">Stream 02</div>
+      <div class="revenue-title">B2B Direct Corporate</div>
+      <p>Custom packages for offices, hotels, wellness spaces.</p>
+      <p>Personalised print selection proposals.</p>
+      <p>Volume pricing for orders of 5+ prints.</p>
+      <p>Cold email outreach + LinkedIn.</p>
+      <div class="revenue-value">Target: 3–5 corporate clients by month 6</div>
+    </div>
+    <div class="revenue-card">
+      <div class="revenue-type">Stream 03</div>
+      <div class="revenue-title">B2C Direct (Shopify)</div>
+      <p>Driven by Instagram, Pinterest, and email newsletter.</p>
+      <p>Seasonal campaigns around collection launches.</p>
+      <p>Gift-focused campaigns in Q4.</p>
+      <p>Every buyer enters the email list.</p>
+      <div class="revenue-value">Target: consistent monthly revenue from month 3</div>
+    </div>
+  </div>
+
+  <h3>Pricing</h3>
+  <div class="channel-list" style="margin-top: 1rem;">
+    <div class="channel-item" style="grid-template-columns: 1fr 1fr 1fr 1fr;">
+      <div style="font-size: 0.8rem; color: var(--muted);">A3 — 29.7×42cm</div>
+      <div style="font-size: 0.8rem; color: var(--muted);">A2 — 42×59.4cm</div>
+      <div style="font-size: 0.8rem; color: var(--muted);">A1 — 59.4×84.1cm</div>
+      <div style="font-size: 0.8rem; color: var(--muted);">A0 — 84.1×118.9cm</div>
+    </div>
+    <div class="channel-item" style="grid-template-columns: 1fr 1fr 1fr 1fr;">
+      <div style="font-family: 'DM Serif Display', serif; font-size: 1.2rem;">€77</div>
+      <div style="font-family: 'DM Serif Display', serif; font-size: 1.2rem;">€100</div>
+      <div style="font-family: 'DM Serif Display', serif; font-size: 1.2rem;">€135</div>
+      <div style="font-family: 'DM Serif Display', serif; font-size: 1.2rem;">€280</div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. CHANNELS -->
+<section id="channels">
+  <div class="section-number">05</div>
+  <div class="section-label">Marketing Channels</div>
+  <h2>Where we show up<br>and why.</h2>
+
+  <div class="channel-list">
+    <div class="channel-item">
+      <div class="channel-name">Instagram</div>
+      <div class="channel-desc">Primary brand channel. Prints in situ, behind the scenes, location stories, Reels, Stories. Both @nopropzz and @KKlausphoto feed the brand. Target collaborations with interior accounts.</div>
+      <div class="channel-priority priority-high">Primary</div>
+    </div>
+    <div class="channel-item">
+      <div class="channel-name">Cold Email Outreach</div>
+      <div class="channel-desc">Personalised B2B emails to interior designers, corporate offices, yoga studios, hotels, cafes across Scandinavia and Estonia. Follow-up sequence of 2 emails per contact. Track in spreadsheet.</div>
+      <div class="channel-priority priority-high">Primary</div>
+    </div>
+    <div class="channel-item">
+      <div class="channel-name">Pinterest</div>
+      <div class="channel-desc">Highest purchase intent of any platform for home decor. Every print pinned with direct shop link. Board structure by collection, room type, and colour. Low effort, long-lasting traffic.</div>
+      <div class="channel-priority priority-high">Primary</div>
+    </div>
+    <div class="channel-item">
+      <div class="channel-name">Press & Editorial</div>
+      <div class="channel-desc">Submit to Dezeen, Wallpaper*, Frame Magazine. Target Nordic design press: Residence (Sweden), Bo Bedre (Denmark). Alex Norqvist collaboration as press hook. One feature = hundreds of qualified leads.</div>
+      <div class="channel-priority priority-med">Medium</div>
+    </div>
+    <div class="channel-item">
+      <div class="channel-name">Email Newsletter</div>
+      <div class="channel-desc">Build list from day one — every buyer subscribed. Monthly sends: new collection previews, behind the scenes, prints in real spaces. Nurtures B2C buyers toward repeat purchase.</div>
+      <div class="channel-priority priority-med">Medium</div>
+    </div>
+    <div class="channel-item">
+      <div class="channel-name">LinkedIn</div>
+      <div class="channel-desc">B2B channel targeting corporate offices, hotel procurement, interior designers. Share the story of the collective. Post about art in workspaces and hospitality environments.</div>
+      <div class="channel-priority priority-low">Supporting</div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. CONTENT -->
+<section id="content">
+  <div class="section-number">06</div>
+  <div class="section-label">Content Strategy</div>
+  <h2>Five pillars.<br>Every piece fits one.</h2>
+  <p>Consistent content is the engine of the B2C business. Every post should serve one of these five purposes.</p>
+
+  <div class="pillars">
+    <div class="pillar">
+      <div class="pillar-number">01</div>
+      <div class="pillar-title">The Prints</div>
+      <p>Beautiful images styled in real spaces. The product doing the talking.</p>
+    </div>
+    <div class="pillar">
+      <div class="pillar-number">02</div>
+      <div class="pillar-title">The Story</div>
+      <p>Behind the shot. The location, the light, the moment. Why this image exists.</p>
+    </div>
+    <div class="pillar">
+      <div class="pillar-number">03</div>
+      <div class="pillar-title">The People</div>
+      <p>Collaborators, trade partners, the collective. Faces behind the work.</p>
+    </div>
+    <div class="pillar">
+      <div class="pillar-number">04</div>
+      <div class="pillar-title">The Spaces</div>
+      <p>Prints installed in hotels, offices, studios. Social proof in real environments.</p>
+    </div>
+    <div class="pillar">
+      <div class="pillar-number">05</div>
+      <div class="pillar-title">The Process</div>
+      <p>How prints are made, materials, made to order. Builds trust and perceived value.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 7. GEO -->
+<section id="geo">
+  <div class="section-number">07</div>
+  <div class="section-label">Geographic Rollout</div>
+  <h2>Start narrow.<br>Go deep.</h2>
+  <p>Better to own Stockholm than to spray across Europe. Establish market presence before expanding.</p>
+
+  <div class="geo-grid">
+    <div class="geo-card">
+      <div class="geo-phase">Phase 1 — Now (Months 1–3)</div>
+      <div class="geo-title">Home Base</div>
+      <div class="geo-countries">Sweden · Denmark · Estonia · Finland</div>
+      <br>
+      <p style="font-size: 0.82rem; color: var(--muted); max-width: 100%;">English and Estonian outreach. Strong design culture. Easy communication. Natural market for the collective's roots.</p>
+    </div>
+    <div class="geo-card">
+      <div class="geo-phase">Phase 2 — Months 4–6</div>
+      <div class="geo-title">Expand</div>
+      <div class="geo-countries">Norway · Switzerland · Germany</div>
+      <br>
+      <p style="font-size: 0.82rem; color: var(--muted); max-width: 100%;">High-income markets. Strong interior design culture. Premium buyers. Hotels and corporate offices as primary targets.</p>
+    </div>
+    <div class="geo-card">
+      <div class="geo-phase">Phase 3 — Months 7–12</div>
+      <div class="geo-title">Scale</div>
+      <div class="geo-countries">Netherlands · Portugal · UK</div>
+      <br>
+      <p style="font-size: 0.82rem; color: var(--muted); max-width: 100%;">Broader European reach. Lisbon as a natural base for the Portugal market. UK for English-language press and buyers.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 8. ROADMAP -->
+<section id="roadmap">
+  <div class="section-number">08</div>
+  <div class="section-label">90-Day Roadmap</div>
+  <h2>What happens<br>next.</h2>
+
+  <div class="timeline">
+    <div class="timeline-phase active">
+      <div class="phase-label">Month 1 — Now</div>
+      <div class="phase-title">Foundation</div>
+      <ul class="phase-items">
+        <li>Complete B2B outreach to 50+ studios across Sweden, Denmark, Estonia, Finland</li>
+        <li>Set up trade partner system in Shopify (unique discount codes)</li>
+        <li>Launch Pinterest account, pin entire collection</li>
+        <li>Identify 10 Instagram accounts to collaborate with</li>
+        <li>Send corporate outreach to offices in Tallinn (LHV, Wise, Swedbank etc.)</li>
+      </ul>
+    </div>
+    <div class="timeline-phase">
+      <div class="phase-label">Month 2</div>
+      <div class="phase-title">Momentum</div>
+      <ul class="phase-items">
+        <li>Follow up on all outreach (second email)</li>
+        <li>First trade partner signed — announce on Instagram</li>
+        <li>Submit to 3 design press outlets</li>
+        <li>Launch email newsletter — first issue</li>
+        <li>Expand outreach to Norway and Switzerland</li>
+      </ul>
+    </div>
+    <div class="timeline-phase">
+      <div class="phase-label">Month 3</div>
+      <div class="phase-title">Conversion</div>
+      <ul class="phase-items">
+        <li>Convert first B2B order</li>
+        <li>Run first Instagram collaboration</li>
+        <li>First B2C campaign — driven by email + Instagram</li>
+        <li>Review what's working, double down on it</li>
+        <li>Begin Germany outreach</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 9. WHY WIN -->
+<section id="why">
+  <div class="section-number">09</div>
+  <div class="section-label">Why This Is Winnable</div>
+  <h2>The case for<br>noPROPZZ.</h2>
+
+  <div class="win-grid">
+    <div class="win-item">
+      <h4>The mass market is crowded. We're not playing there.</h4>
+      <p>Desenio owns affordable. noPROPZZ owns authentic. Different market, different buyer, different conversation.</p>
+    </div>
+    <div class="win-item">
+      <h4>B2B is underserved by every competitor.</h4>
+      <p>Most print shops ignore interior designers and corporate clients entirely. One designer relationship = 10 placements. This is the fastest path to revenue.</p>
+    </div>
+    <div class="win-item">
+      <h4>The story is real — that is the marketing.</h4>
+      <p>Two photographers. Real locations. Real collaboration. Authentic authorship is the rarest thing in the print market right now.</p>
+    </div>
+    <div class="win-item">
+      <h4>Estonia is an untapped home base.</h4>
+      <p>No one is doing fine art photography prints at this level from the Baltic-Scandinavian space. That is both a positioning advantage and a press hook.</p>
+    </div>
+    <div class="win-item">
+      <h4>The timing is exactly right.</h4>
+      <p>2026 wall art trends: sunsets, coastal, nature, travel. noPROPZZ's core collections are precisely what the market is searching for right now.</p>
+    </div>
+    <div class="win-item">
+      <h4>Every sale compounds.</h4>
+      <p>Made to order means no inventory risk. Every trade partner is a passive sales channel. Every press feature is permanent traffic. The business gets easier as it grows.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CLOSING -->
+<div class="closing">
+  <div class="section-label">noPROPZZ — 2026</div>
+  <h2>Art that earns its place.</h2>
+  <p>We tell stories, push buttons, and make art. Strong ideas grow through collaboration between people, places, and perspectives.</p>
+  <a class="closing-link" href="https://nopropzz.com/collections/all" target="_blank">Browse the Collection</a>
+</div>
+
+</body>
+</html>
